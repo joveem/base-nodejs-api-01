@@ -1,0 +1,4 @@
+# Codex CLI project configuration for base-nodejs-api-01
+model = "gpt-5-codex"
+model_reasoning_effort = "high"
+approval_mode = "full_access"
